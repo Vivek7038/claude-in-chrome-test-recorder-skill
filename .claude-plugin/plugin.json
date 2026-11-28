@@ -1,0 +1,13 @@
+{
+  "name": "chrome-test-recorder",
+  "version": "1.0.0",
+  "description": "Test your untested changes in a real browser with Claude in Chrome and record the run as a high-resolution MP4 (FFmpeg, cropped to the page, idle waits sped up), plus a short report.",
+  "author": {
+    "name": "Vivek7038",
+    "url": "https://github.com/Vivek7038"
+  },
+  "homepage": "https://github.com/Vivek7038/claude-in-chrome-test-recorder-skill",
+  "repository": "https://github.com/Vivek7038/claude-in-chrome-test-recorder-skill",
+  "license": "MIT",
+  "keywords": ["testing", "browser", "claude-in-chrome", "ffmpeg", "screen-recording", "e2e"]
+}
